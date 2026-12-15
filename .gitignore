@@ -1,0 +1,16 @@
+# 字节码与缓存文件
+__pycache__/
+*.py[cod]
+
+# 虚拟环境
+.venv/
+venv/
+
+# 编辑器
+.vscode/
+.idea/
+
+# 系统与临时文件
+.DS_Store
+Thumbs.db
+*.log
